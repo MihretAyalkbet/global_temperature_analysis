@@ -30,7 +30,7 @@ This information can help governments plan for better **climate adaptation and w
 
 
 
-### 2, Distribution of Average Temperatures
+### 3, Distribution of Average Temperatures
 The histogram shows the **spread of all temperature readings** in the dataset.  
 Most temperatures fall between **10°C and 20°C**, which is normal for the global average.  
 There are fewer very low or very high temperatures, showing that the data mainly covers **moderate climates**.  
